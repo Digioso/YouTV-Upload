@@ -1,2 +1,2 @@
 # YouTV-Upload
-Automati upload episodes to You-TV (https://you-tv.com)
+Automatically upload episodes to You-TV (https://you-tv.com)
