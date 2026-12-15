@@ -1,33 +1,37 @@
 [
   {
-    "file": "Ione 3.mp4",
-    "title": "Uniworld Direct Episode 3",
+    "file": "Was ist P&P 2.mp4",
+    "thumbnail": "was ist-2.png",
+    "title": "Wie funktioniert Pen & Paper? | Einfach erklärt von Ione",
+    "description": "Wie funktioniert #Pen&Paper ? | Einfach erklärt von Ione Was ist eigentlich ein #Pen&Paper Rollenspiel – und wie funktioniert das genau? In diesem Video erklärt dir Ione, wie du dir deine eigene #Spielfigur baust, was #Spielleitung und Spieler*innen machen, und wozu man #Charakterbögen, #Regelwerke und #Würfel braucht. Egal ob du neugierig bist oder selbst einsteigen willst – hier erfährst du alles Wichtige auf einen Blick!",
     "privacy": "PUBLIC",
-    "tags": ["uniworld", "shortdrama", "scifi", "cyberpunk", "webseries", "vr", "savageworlds"],
-    "categories": ["Adventure", "Action", "Fantasy", "Sci-Fi", "Mystery"],
+    "tags": ["Uniworld","Ione Erklärt","Pen And Paper","Rollenspiel","SciFi Fantasy","RPG Erklärung","Virtuelle Welten","Ione","Savage Worlds","Pen & Paper","TTRPG","Tabletop","Das Schwaze Auge","Dnd","Dungeons & Dragons","Metaversum","Metaverse","Cyberpunk","Shadowrun","Charakterbogen"],
+    "categories": ["Documentary", "Animation", "Fantasy", "Sci-Fi", "Mystery"],
     "language": "de",
     "aiGenerated": true,
     "contentRating": "PG_13",
     "series": {
-      "title": "Uniworld Direct",
+      "title": "Ione erklärt die Welt von Uniworld",
       "seasonNumber": 1,
-      "episodeNumber": 3
+      "episodeNumber": 2
     },
     "accessTier": "free"
   },
   {
-    "file": "#Elfen #Online gestartet! 🚀 Aber wo ist Kaleon - Uniworld Folge 4.mp4",
-    "title": "Uniworld Direct Episode 4",
+    "file": "Uniworld.mov",
+    "thumbnail": "thumb.png",
+    "title": "Was ist die Uniworld? | Das Pen & Paper System für digitale Welten",
+    "description": "Was ist die #Uniworld? | Das Pen & Paper System für digitale Welten Tauche ein in die Uniworld – ein deutschsprachiges Pen & Paper System, das digitale Welten wie in #ReadyPlayerOne, #SwordArtOnline, oder #LitRPG  simuliert! In diesem Einführungsvideo zeigt dir Ione, was Uniworld so besonders macht:🎲 Die Verbindung aus klassischem Pen & Paper mit futuristischen VR-Elementen 👤 Charaktere, Avatare und Welt-Avatare 📚 Spielmechanik auf Basis von Savage Worlds 🌐 Die perfekte Mischung aus realer und virtueller Welt Egal ob du Anfänger*in oder erfahrener Rollenspieler bist – Uniworld bietet dir neue kreative Möglichkeiten.",
     "privacy": "PUBLIC",
-    "tags": ["uniworld", "shortdrama", "scifi", "cyberpunk", "webseries", "vr", "savageworlds"],
-    "categories": ["Adventure", "Action", "Fantasy", "Sci-Fi", "Mystery"],
+    "tags": ["Uniworld","Ione Erklärt","Pen And Paper","Rollenspiel","SciFi Fantasy","RPG Erklärung","Virtuelle Welten","Ione","Savage Worlds","Pen & Paper","TTRPG","Tabletop","Das Schwaze Auge","Dnd","Dungeons & Dragons","Metaversum","Metaverse","Cyberpunk","Shadowrun","Charakterbogen"],
+    "categories": ["Documentary", "Animation", "Fantasy", "Sci-Fi", "Mystery"],
     "language": "de",
     "aiGenerated": true,
     "contentRating": "PG_13",
     "series": {
-      "title": "Uniworld Direct",
+      "title": "Ione erklärt die Welt von Uniworld",
       "seasonNumber": 1,
-      "episodeNumber": 4
+      "episodeNumber": 3
     },
     "accessTier": "free"
   }
