@@ -1,9 +1,9 @@
 [
   {
-    "file": "Was ist P&P 2.mp4",
-    "thumbnail": "was ist-2.png",
-    "title": "Wie funktioniert Pen & Paper? | Einfach erklärt von Ione",
-    "description": "Wie funktioniert #Pen&Paper ? | Einfach erklärt von Ione Was ist eigentlich ein #Pen&Paper Rollenspiel – und wie funktioniert das genau? In diesem Video erklärt dir Ione, wie du dir deine eigene #Spielfigur baust, was #Spielleitung und Spieler*innen machen, und wozu man #Charakterbögen, #Regelwerke und #Würfel braucht. Egal ob du neugierig bist oder selbst einsteigen willst – hier erfährst du alles Wichtige auf einen Blick!",
+    "file": "Uniworld-intro.mp4",
+    "thumbnail": "thumb.png",
+    "title": "Uniworld Intro - Was ist die Uniworld? | Das Pen & Paper System für digitale Welten",
+    "description_file": "intro.txt",
     "privacy": "PUBLIC",
     "tags": ["Uniworld","Ione Erklärt","Pen And Paper","Rollenspiel","SciFi Fantasy","RPG Erklärung","Virtuelle Welten","Ione","Savage Worlds","Pen & Paper","TTRPG","Tabletop","Das Schwaze Auge","Dnd","Dungeons & Dragons","Metaversum","Metaverse","Cyberpunk","Shadowrun","Charakterbogen"],
     "categories": ["Documentary", "Animation", "Fantasy", "Sci-Fi", "Mystery"],
@@ -13,15 +13,15 @@
     "series": {
       "title": "Ione erklärt die Welt von Uniworld",
       "seasonNumber": 1,
-      "episodeNumber": 2
+      "episodeNumber": 4
     },
     "accessTier": "free"
   },
   {
-    "file": "Uniworld.mov",
-    "thumbnail": "thumb.png",
-    "title": "Was ist die Uniworld? | Das Pen & Paper System für digitale Welten",
-    "description": "Was ist die #Uniworld? | Das Pen & Paper System für digitale Welten Tauche ein in die Uniworld – ein deutschsprachiges Pen & Paper System, das digitale Welten wie in #ReadyPlayerOne, #SwordArtOnline, oder #LitRPG  simuliert! In diesem Einführungsvideo zeigt dir Ione, was Uniworld so besonders macht:🎲 Die Verbindung aus klassischem Pen & Paper mit futuristischen VR-Elementen 👤 Charaktere, Avatare und Welt-Avatare 📚 Spielmechanik auf Basis von Savage Worlds 🌐 Die perfekte Mischung aus realer und virtueller Welt Egal ob du Anfänger*in oder erfahrener Rollenspieler bist – Uniworld bietet dir neue kreative Möglichkeiten.",
+    "file": "Uniworld-Charakter.mp4",
+    "thumbnail": "charakter.png",
+    "title": "Was ist die Uniworld? | Das Pen & Paper System für digitale Welten - Was ist ein Charakter? #gaming",
+    "description": "Tauche ein in die Uniworld – ein deutschsprachiges Pen & Paper System, das digitale Welten wie in #ReadyPlayerOne,  #SwordArtOnline, oder #LitRPG  simuliert! Was ist die Uniworld? | Das Pen & Paper System für digitale Welten - Was ist ein Charakter? #gamingIn diesem Einführungsvideo zeigt dir Ione, was Uniworld so besonders macht: 🎲 Die Verbindung aus klassischem Pen & Paper mit futuristischen VR-Elementen👤 Charaktere, Avatare und Welt-Avatare  📚 Spielmechanik auf Basis von Savage Worlds 🌐 Die perfekte Mischung aus realer und virtueller Welt Egal ob du Anfänger*in oder erfahrener Rollenspieler bist – Uniworld bietet dir neue kreative Möglichkeiten.",
     "privacy": "PUBLIC",
     "tags": ["Uniworld","Ione Erklärt","Pen And Paper","Rollenspiel","SciFi Fantasy","RPG Erklärung","Virtuelle Welten","Ione","Savage Worlds","Pen & Paper","TTRPG","Tabletop","Das Schwaze Auge","Dnd","Dungeons & Dragons","Metaversum","Metaverse","Cyberpunk","Shadowrun","Charakterbogen"],
     "categories": ["Documentary", "Animation", "Fantasy", "Sci-Fi", "Mystery"],
@@ -31,7 +31,37 @@
     "series": {
       "title": "Ione erklärt die Welt von Uniworld",
       "seasonNumber": 1,
-      "episodeNumber": 3
+      "episodeNumber": 5
+    },
+    "accessTier": "free"
+  },
+  {
+    "file": "Uniworld-Avatare.mp4",
+    "thumbnail": "avatar.png",
+    "title": "Was ist die Uniworld? | Das Pen & Paper System für digitale Welten - Was ist ein Avatar? #gaming #vr",
+    "description": [
+  "Tauche ein in die Uniworld – ein deutschsprachiges Pen & Paper System, das digitale Welten wie in #ReadyPlayerOne, #SwordArtOnline, oder #LitRPG  simuliert!",
+  "",
+  "Was ist die Uniworld? | Das Pen & Paper System für digitale Welten - Was ist ein Avatar? #gaming #vr",
+  "",
+  "In diesem Einführungsvideo zeigt dir Ione, was Uniworld so besonders macht:",
+  "🎲 Die Verbindung aus klassischem Pen & Paper mit futuristischen VR-Elementen",
+  "👤 Charaktere, Avatare und Welt-Avatare",
+  "📚 Spielmechanik auf Basis von Savage Worlds",
+  "🌐 Die perfekte Mischung aus realer und virtueller Welt",
+  "",
+  "Egal ob du Anfänger*in oder erfahrener Rollenspieler bist – Uniworld bietet dir neue kreative Möglichkeiten."
+],
+    "privacy": "PUBLIC",
+    "tags": ["Uniworld","Ione Erklärt","Pen And Paper","Rollenspiel","SciFi Fantasy","RPG Erklärung","Virtuelle Welten","Ione","Savage Worlds","Pen & Paper","TTRPG","Tabletop","Das Schwaze Auge","Dnd","Dungeons & Dragons","Metaversum","Metaverse","Cyberpunk","Shadowrun","Charakterbogen"],
+    "categories": ["Documentary", "Animation", "Fantasy", "Sci-Fi", "Mystery"],
+    "language": "de",
+    "aiGenerated": true,
+    "contentRating": "PG_13",
+    "series": {
+      "title": "Ione erklärt die Welt von Uniworld",
+      "seasonNumber": 1,
+      "episodeNumber": 6
     },
     "accessTier": "free"
   }
